@@ -1,0 +1,25 @@
+# Environment
+.env
+
+# Virtual environment
+venv/
+
+# ChromaDB store
+chroma_store/
+
+# Uploaded PDFs
+uploads/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
